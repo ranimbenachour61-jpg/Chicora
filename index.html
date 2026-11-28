@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chicora - Boutique en ligne</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#accueil">Chicora</a>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#produits">Produits</a>
+      <a href="#panier">Panier (<span id="cart-count">0</span>)</a>
+      <a href="#assistant">Assistant</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <p class="small-title">BOUTIQUE EN LIGNE</p>
+      <h1>L’élégance commence ici.</h1>
+      <p>Une boutique en ligne dédiée à la mode féminine.</p>
+      <a class="main-button" href="#produits">Découvrir les produits</a>
+    </section>
+
+    <section class="section" id="produits">
+      <h2>Nos produits</h2>
+      <p class="intro">Découvrez notre sélection.</p>
+      <div class="products">
+      <article class="product">
+        <div class="product-picture">👗</div>
+        <h3>Robe Élégance</h3>
+        <p>Robe élégante pour vos sorties.</p>
+        <strong>89 DT</strong>
+        <button onclick="addToCart('Robe Élégance', '89 DT')">Ajouter au panier</button>
+      </article>
+      <article class="product">
+        <div class="product-picture">👜</div>
+        <h3>Sac Luna</h3>
+        <p>Un sac simple et chic.</p>
+        <strong>65 DT</strong>
+        <button onclick="addToCart('Sac Luna', '65 DT')">Ajouter au panier</button>
+      </article>
+      <article class="product">
+        <div class="product-picture">👚</div>
+        <h3>Chemise Sofia</h3>
+        <p>Une chemise légère et moderne.</p>
+        <strong>55 DT</strong>
+        <button onclick="addToCart('Chemise Sofia', '55 DT')">Ajouter au panier</button>
+      </article>
+      </div>
+    </section>
+
+    <section class="section cart-section" id="panier">
+      <h2>Mon panier</h2>
+      <ul id="cart-list"><li>Votre panier est vide.</li></ul>
+      <p class="total">Total : <strong id="cart-total">0 DT</strong></p>
+      <button class="clear-button" onclick="clearCart()">Vider le panier</button>
+    </section>
+
+    <section class="section assistant" id="assistant">
+      <h2>Assistant Chicora</h2>
+      <p class="intro">Posez une question à notre chatbot.</p>
+      <div class="chat-box">
+        <div id="chat-messages" class="messages">
+          <p class="bot-message">Bonjour ! Bienvenue chez Chicora. Comment puis-je vous aider ?</p>
+        </div>
+        <form id="chat-form">
+          <input id="user-message" type="text" placeholder="Écrivez votre question..." required>
+          <button type="submit">Envoyer</button>
+        </form>
+      </div>
+      <p class="note">Ce chatbot utilise des réponses simples prédéfinies. Une API intelligente pourra être ajoutée plus tard.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Chicora — Tous droits réservés.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
